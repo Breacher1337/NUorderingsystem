@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NUorderingsystem" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/nu_navy</item>
+        <item name="colorPrimaryVariant">@color/nu_navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/nu_gold</item>
+        <item name="colorSecondaryVariant">@color/nu_gold</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorControlNormal">@color/line_gray</item>
+        <item name="colorControlActivated">@color/nu_navy</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

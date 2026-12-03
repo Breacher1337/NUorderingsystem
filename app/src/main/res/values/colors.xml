@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nu_navy">#00205B</color>
+    <color name="nu_gold">#F2C200</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="subtitle_gray">#6E6E6E</color>
+    <color name="hint_gray">#9E9E9E</color>
+    <color name="line_gray">#757575</color>
+</resources>

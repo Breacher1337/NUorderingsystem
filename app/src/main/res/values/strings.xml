@@ -9,4 +9,17 @@
     <string name="btn_login">LOGIN</string>
     <string name="msg_empty_fields">Please enter your username and password.</string>
     <string name="msg_welcome">Welcome, %1$s!</string>
+    <string name="default_customer">student</string>
+    <string name="choose_food_label">Choose your food</string>
+    <string name="food_burger">Burger</string>
+    <string name="food_fries">Fries</string>
+    <string name="food_iced_tea">Iced Tea</string>
+    <string name="food_burger_price">Burger • ₱65</string>
+    <string name="food_fries_price">Fries • ₱45</string>
+    <string name="food_iced_tea_price">Iced Tea • ₱35</string>
+    <string name="btn_view_order">View Order</string>
+    <string name="msg_no_food_selected">Please choose a food first.</string>
+    <string name="order_summary_title">Order Summary</string>
+    <string name="order_price">Price: ₱%1$s</string>
+    <string name="order_customer">Customer: %1$s</string>
 </resources>

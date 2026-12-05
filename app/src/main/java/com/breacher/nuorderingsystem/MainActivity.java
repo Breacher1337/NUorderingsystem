@@ -1,5 +1,6 @@
 package com.breacher.nuorderingsystem;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -7,6 +8,8 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
+
+    public static final String EXTRA_USERNAME = "com.breacher.nuorderingsystem.EXTRA_USERNAME";
 
     private EditText etUsername;
     private EditText etPassword;
@@ -28,7 +31,9 @@ public class MainActivity extends AppCompatActivity {
             if (username.isEmpty() || password.isEmpty()) {
                 Toast.makeText(this, R.string.msg_empty_fields, Toast.LENGTH_SHORT).show();
             } else {
-                Toast.makeText(this, getString(R.string.msg_welcome, username), Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this, MenuActivity.class);
+                intent.putExtra(EXTRA_USERNAME, username);
+                startActivity(intent);
             }
         });
     }

@@ -9,4 +9,23 @@
     <string name="btn_login">LOGIN</string>
     <string name="msg_empty_fields">Please enter your username and password.</string>
     <string name="msg_welcome">Welcome, %1$s!</string>
+    <string name="register_subtitle">Create your account to get started.</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_contact">Contact No.</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_register">REGISTER</string>
+    <string name="msg_check_fields">Check all fields</string>
+    <string name="profile_subtitle">Please review your information.</string>
+    <string name="label_name">Full name</string>
+    <string name="label_address">Address</string>
+    <string name="label_email">Email</string>
+    <string name="label_contact">Contact No.</string>
+    <string name="btn_confirm">CONFIRM</string>
+    <string name="msg_registration_complete">Registration complete</string>
+    <string name="btn_share">Share summary</string>
+    <string name="btn_home">HOME</string>
+    <string name="msg_share_summary">Registration complete: %1$s</string>
+    <string name="share_chooser_title">Share summary</string>
 </resources>
